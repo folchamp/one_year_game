@@ -48,7 +48,8 @@ class Images {
         "archer",
         "berserker",
         "druid",
-        "healer"
+        "healer",
+        "cat"
     ]);
 
     static resourceImages = Util.loadImages("resources/", [

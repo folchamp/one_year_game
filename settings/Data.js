@@ -2642,6 +2642,7 @@ class Data {
                 energy: 3
             },
             combatStats: {
+                amountOfSummons: 3,
                 hp: 80,
                 actions: 3,
                 powers: {
@@ -2653,6 +2654,23 @@ class Data {
                         healAmount: 12,
                         description: "La foi apaise les corps",
                         zone: { type: "circle", size: 0 }
+                    },
+                    cat: {
+                        displayName: "chat",
+                        damage: 0,
+                        range: 1,
+                        effect: "summon",
+                        summonName: "cat",
+                        description: "Invocation d'un chat (3 nourriture)",
+                        zone: { type: "circle", size: 0 },
+                        price: { food: 3 }
+                    },
+                    basicAttack: {
+                        displayName: "Insultes",
+                        damage: 5,
+                        range: 4,
+                        description: "Une insulte bien sentie peut retourner le cours d'une bagarre",
+                        zone: { type: "circle", size: 0 },
                     }
                 }
             },
@@ -2813,6 +2831,38 @@ class Data {
                         damage: 9,
                         range: 1,
                         description: "Une attaque peu douloureuse mais mortelle quand elle est subie en grande quantité.",
+                        zone: { type: "circle", size: 0 }
+                    }
+                }
+            }
+        },
+        cat: {
+            unitName: "cat",
+            isHarvester: false,
+            range: 1,
+            sprite: { imageName: "cat", width: 64, height: 64, radius: 48 },
+            hitbox: { type: "circle", radius: 48 },
+            unitPrice: {
+                food: 3
+            },
+            combatStats: {
+                hp: 5,
+                actions: 4,
+                powers: {
+                    basicAttack: {
+                        displayName: "griffes",
+                        damage: 3,
+                        range: 1,
+                        description: "Une attaque peu douloureuse.",
+                        zone: { type: "circle", size: 0 }
+                    },
+                    licks: {
+                        displayName: "coups de langue",
+                        damage: 0,
+                        effect: "heal",
+                        healAmount: 3,
+                        range: 1,
+                        description: "Un peu de réconfort.",
                         zone: { type: "circle", size: 0 }
                     }
                 }
