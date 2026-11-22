@@ -582,6 +582,8 @@ balance
 
 ♥ 21/11/2026
 healer's cat
+♥ 22/11/2026
+RAC validator, resources don't produce the same resources in two different ways anymore
 
 ********************
 TODO

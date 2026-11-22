@@ -7,6 +7,7 @@ class RacValidator {
         let knowledgesChecker = {};
         for (let resourceName in Data.resources) {
             let countDuplicateGets = 0;
+            let sameGetTwiceOrMore = {};
             const resourceData = Data.resources[resourceName];
             countResources++;
             if (Images.resourceImages[resourceName] === undefined) {
@@ -16,6 +17,10 @@ class RacValidator {
                 const requiresOneOf = resourceData.actions[actionName].requiresOneOf;
                 const learn = resourceData.actions[actionName].learn;
                 const get = resourceData.actions[actionName].get;
+                if (sameGetTwiceOrMore[get] !== undefined) {
+                    console.warn(`${resourceName} produit ${get} de plusieurs façons`)
+                }
+                sameGetTwiceOrMore[get] = true;
                 if (get === resourceName) {
                     countDuplicateGets++;
                 }
