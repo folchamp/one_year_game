@@ -18,6 +18,7 @@ class PowerSystem {
     }
     heal(entity, heal) {
         const combatStats = this.ECS.CombatStats.get(entity);
+        combatStats.actualHP ??= combatStats.hp // n'assigner les points de vie actuels que s'il n'en a pas déjà
         combatStats.actualHP = Math.min(combatStats.hp, combatStats.actualHP + heal);
         this.eventDispatcher.emit("boostPA", { entity: entity });
     }

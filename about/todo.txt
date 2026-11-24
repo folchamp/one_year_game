@@ -579,17 +579,21 @@ testing
 ♥ 19/11/2026
 testing
 balance
-
-
 ♥ 21/11/2026
 healer's cat
 ♥ 22/11/2026
 RAC validator, resources don't produce the same resources in two different ways anymore
+♥ 23/11/2026
+rien fait :-( 
+♥ 24/11/2026
+testing
 
 ********************
 TODO
 ********************
 ---------- EN COURS ----------
+bg HP berserk (il lance du vol de vie en étant full life ?)
+
 regrouper le minerai en un seul ???
 le boost de PA ne sert qu'au tour suivant
 isHexPositionOccupied
