@@ -587,12 +587,12 @@ RAC validator, resources don't produce the same resources in two different ways 
 rien fait :-( 
 ♥ 24/11/2026
 testing
+bg HP berserk (il lance du vol de vie en étant full life ?)
 
 ********************
 TODO
 ********************
 ---------- EN COURS ----------
-bg HP berserk (il lance du vol de vie en étant full life ?)
 
 regrouper le minerai en un seul ???
 le boost de PA ne sert qu'au tour suivant
