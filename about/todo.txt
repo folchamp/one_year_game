@@ -587,25 +587,36 @@ RAC validator, resources don't produce the same resources in two different ways 
 rien fait :-( 
 ♥ 24/11/2026
 testing
-bg HP berserk (il lance du vol de vie en étant full life ?)
+bug HP berserk (il lance du vol de vie en étant full life -> NaN)
+♥ 25/11/2026
+hospitalisation, jour 1
+rien fait :-( 
+♥ 26/11/2026
+hospitalisation, jour 2
+ajouter un concept de "maîtrise" : quand on a découvert tous les "learns" d'une ressource, elle génère moins de fatigue
+les healers n'harvestent plus
+l'IA utilise les invocations
+augmenter le nombre d'unités différentes
+chaque categorie de ressource sert pour une unité
+toutes les ressources peuvent se créer elles-mêmes
+une dizaine de corrections de micro-bugs
+
+
 
 ********************
 TODO
 ********************
 ---------- EN COURS ----------
-
+menu ♦ new game ♦ continue ♦ help ♦ about  
+bouton play again
 regrouper le minerai en un seul ???
 le boost de PA ne sert qu'au tour suivant
 isHexPositionOccupied
-chaque categorie de ressource sert pour une unité
 les hexagones que tu es le seul à avoir exploré ont un marquage
-menu ♦ new game ♦ continue ♦ help ♦ about  
 1 de bouffe par personnnage à payer chaque tour pour éviter le snowball infini : sinon -1hp à chaque personnage
 créer un système de population (genre Praetorians) pour limiter l'explosivité
 réduire l'avantage de celui qui commence
-augmenter le nombre d'unités différentes
 améliorer l'ia
-l'IA n'utilise pas les invocations
 pouvoir de déplacement "galop" en ligne qui touche tous les adversaires sur le chemin
 retirer toutes les valeurs encodées en dur et aller les glisser dans Settings
 

@@ -142,6 +142,9 @@ class UI {
                     ["powerDamageContainer",
                         "damageImage",
                         "powerDamageText"],
+                    ["powerHealContainer",
+                        "healImage",
+                        "powerHealText"],
                     ["powerEffectContainer",
                         "effectImage",
                         "powerEffectText"
@@ -151,14 +154,17 @@ class UI {
             );
             this.powerRangeContainer.classList.add("powerDetailContainer");
             this.powerDamageContainer.classList.add("powerDetailContainer");
+            this.powerHealContainer.classList.add("powerDetailContainer");
             this.powerEffectContainer.classList.add("powerDetailContainer");
 
             this.effectImage.src = Images.otherImages["effect"].src;
             this.rangeImage.src = Images.otherImages["range"].src;
             this.damageImage.src = Images.otherImages["damage"].src;
+            this.healImage.src = Images.otherImages["heal"].src;
             this.powerNameText.innerText = `${power.displayName} (${this.hotkeys[powerCount]})`;
             this.powerRangeText.innerText = power.range;
             this.powerDamageText.innerText = power.damage;
+            this.powerHealText.innerText = power.healAmount;
             this.powerEffectText.innerText = power.effect;
             if (power.effect === undefined) {
                 Util.hide(this.powerEffectContainer);
@@ -168,6 +174,9 @@ class UI {
             }
             if (power.damage === 0) {
                 Util.hide(this.powerDamageContainer);
+            }
+            if (power.healAmount === 0 || power.healAmount === undefined) {
+                Util.hide(this.powerHealContainer);
             }
             this.singlePowerContainer.addEventListener("click", (event) => {
                 this.uiActions.powerButtonClick(entity, power);
@@ -227,7 +236,8 @@ class UI {
         for (let actionName in resource.resourceData.actions) {
             let action = resource.resourceData.actions[actionName];
             let get = action.get;
-            let fatigue = Data.categories[Data.resources[get].category].fatigue;
+            let masters = this.humanPlayer.community.doesKnowEverything(action.learn);
+            let fatigue = Data.categories[Data.resources[get].category].fatigue - (masters ? Settings.masteryFatigueReduction : 0);
             Util.quickStructure(this.resourceActionsContainer, this,
                 ["actionContainer",
                     "categoryImage",
@@ -235,7 +245,7 @@ class UI {
                     "getImage"
                 ]
             );
-            this.actionText.innerText = `${action.displayName} (${fatigue}) -> `;
+            this.actionText.innerText = `${action.displayName}${masters ? " ⭐ " : " "}(${fatigue}) -> `;
             this.categoryImage.src = Images.categoryImages[Data.categories[Data.resources[action.get].category].categoryImageName].src;
             this.categoryImage.width = Settings.categoryImageSize;
             this.getImage.src = Images.resourceImages[get].src;
@@ -249,7 +259,7 @@ class UI {
             }
             this.tooltip.attach(this.actionContainer, `${action.displayName} : ${resource.resourceData.displayName}\n
                 Vous gagnez 1x${Data.resources[get].displayName} (catégorie ${Data.categories[Data.resources[action.get].category].categoryDisplayName}).\n
-                La tuile prend ${fatigue} points de fatigue.`);
+                La tuile prend ${fatigue} points de fatigue. ${masters ? "Vous maîtrisez cette action" : ""}`);
         };
     }
     update() {

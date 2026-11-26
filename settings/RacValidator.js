@@ -8,6 +8,7 @@ class RacValidator {
         for (let resourceName in Data.resources) {
             let countDuplicateGets = 0;
             let sameGetTwiceOrMore = {};
+            // let getsOwnResource = false;
             const resourceData = Data.resources[resourceName];
             countResources++;
             if (Images.resourceImages[resourceName] === undefined) {
@@ -54,6 +55,9 @@ class RacValidator {
             }
             if (countDuplicateGets > 1) {
                 console.warn(`${resourceName} has duplicate gets`);
+            }
+            if (countDuplicateGets === 0) {
+                console.warn(`${resourceName} doesn't get themself`);
             }
         }
         // console.log(knowledgesChecker);

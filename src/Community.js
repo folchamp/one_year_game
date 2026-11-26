@@ -4,6 +4,10 @@ class Community {
     constructor() {
         this.knowledge = ["starter"];
     }
+    doesKnowEverything(knowledge) {
+        const unknownKnowledge = knowledge.filter((item) => !this.knowledge.includes(item));
+        return unknownKnowledge.length === 0;
+    }
     learn(knowledge) {
         // lors d'un apprentissage, on n'apprend en réalité qu'une seule connaissance parmi une liste 
         const unknownKnowledge = knowledge.filter((item) => !this.knowledge.includes(item)); // et on favorise les connaissances nouvelles

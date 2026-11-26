@@ -57,16 +57,6 @@ class Data {
             "category": "food",
             "regeneration": 1,
             "actions": {
-                "irrigate": {
-                    "requiresOneOf": [],
-                    "learn": [
-                        "nutrition",
-                        "hygiene",
-                        "water_quality"
-                    ],
-                    "get": "wild_wheat",
-                    "displayName": "Arroser"
-                },
                 "store": {
                     "requiresOneOf": [
                         "water_sources",
@@ -80,6 +70,16 @@ class Data {
                     ],
                     "get": "clean_water",
                     "displayName": "Stocker"
+                },
+                "irrigate": {
+                    "requiresOneOf": [],
+                    "learn": [
+                        "nutrition",
+                        "hygiene",
+                        "water_quality"
+                    ],
+                    "get": "wild_wheat",
+                    "displayName": "Arroser"
                 },
                 "analyze": {
                     "requiresOneOf": [
@@ -287,16 +287,6 @@ class Data {
             "category": "tool",
             "regeneration": 1,
             "actions": {
-                "knap": {
-                    "requiresOneOf": [],
-                    "learn": [
-                        "flint_knapping",
-                        "stone_knapping",
-                        "cutting"
-                    ],
-                    "get": "tool",
-                    "displayName": "Tailler"
-                },
                 "strike": {
                     "requiresOneOf": [
                         "fire",
@@ -310,6 +300,16 @@ class Data {
                     ],
                     "get": "flint",
                     "displayName": "Frapper"
+                },
+                "knap": {
+                    "requiresOneOf": [],
+                    "learn": [
+                        "flint_knapping",
+                        "stone_knapping",
+                        "cutting"
+                    ],
+                    "get": "tool",
+                    "displayName": "Tailler"
                 },
                 "analyze": {
                     "requiresOneOf": [
@@ -470,17 +470,6 @@ class Data {
             "category": "comfort",
             "regeneration": 1,
             "actions": {
-                "shape": {
-                    "requiresOneOf": [],
-                    "learn": [
-                        "glass_working",
-                        "shaping",
-                        "containers",
-                        "silica"
-                    ],
-                    "get": "containers",
-                    "displayName": "Façonner"
-                },
                 "melt": {
                     "requiresOneOf": [
                         "kiln",
@@ -497,6 +486,17 @@ class Data {
                     ],
                     "get": "glass",
                     "displayName": "Refondre"
+                },
+                "shape": {
+                    "requiresOneOf": [],
+                    "learn": [
+                        "glass_working",
+                        "shaping",
+                        "containers",
+                        "silica"
+                    ],
+                    "get": "containers",
+                    "displayName": "Façonner"
                 },
                 "analyze": {
                     "requiresOneOf": [
@@ -845,6 +845,21 @@ class Data {
             "category": "food",
             "regeneration": 1,
             "actions": {
+                "store": {
+                    "requiresOneOf": [
+                        "storage",
+                        "food_storage",
+                        "containers",
+                        "flour",
+                        "food_safety"
+                    ],
+                    "learn": [
+                        "grain_storage",
+                        "preservation"
+                    ],
+                    "get": "flour",
+                    "displayName": "Stocker"
+                },
                 "mix": {
                     "requiresOneOf": [],
                     "learn": [
@@ -867,21 +882,6 @@ class Data {
                     ],
                     "get": "bread",
                     "displayName": "Cuire"
-                },
-                "store": {
-                    "requiresOneOf": [
-                        "storage",
-                        "food_storage",
-                        "containers",
-                        "flour",
-                        "food_safety"
-                    ],
-                    "learn": [
-                        "grain_storage",
-                        "preservation"
-                    ],
-                    "get": "flour",
-                    "displayName": "Stocker"
                 }
             }
         },
@@ -1026,6 +1026,14 @@ class Data {
             "category": "comfort",
             "regeneration": 1,
             "actions": {
+                "lenghten": {
+                    "requiresOneOf": [
+                    ],
+                    "learn": [
+                    ],
+                    "get": "string",
+                    "displayName": "Allonger"
+                },
                 "braid": {
                     "requiresOneOf": [
                         "cordage",
@@ -1051,15 +1059,7 @@ class Data {
                     "learn": [],
                     "get": "clothes",
                     "displayName": "Tisser"
-                },
-                // "knot": {
-                //     "requiresOneOf": [
-                //     ],
-                //     "learn": [
-                //     ],
-                //     "get": "rope",
-                //     "displayName": "Nouer"
-                // }
+                }
             }
         },
         "hide": {
@@ -1377,6 +1377,20 @@ class Data {
             "category": "medicine",
             "regeneration": 1,
             "actions": {
+                "improve": {
+                    "requiresOneOf": [
+                        "chemistry",
+                        "herbalism",
+                        "experimentation",
+                        "poisoning"
+                    ],
+                    "learn": [
+                        "medicinal_preparations",
+                        "dosage"
+                    ],
+                    "get": "medicine",
+                    "displayName": "Améliorer"
+                },
                 "test": {
                     "requiresOneOf": [
                         "science",
@@ -1400,20 +1414,6 @@ class Data {
                 //     "get": "science",
                 //     "displayName": "Analyser"
                 // },
-                "improve": {
-                    "requiresOneOf": [
-                        "chemistry",
-                        "herbalism",
-                        "experimentation",
-                        "poisoning"
-                    ],
-                    "learn": [
-                        "medicinal_preparations",
-                        "dosage"
-                    ],
-                    "get": "medicine",
-                    "displayName": "Améliorer"
-                }
             }
         },
         "iron_ore": {
@@ -1455,6 +1455,14 @@ class Data {
             "category": "building_material",
             "regeneration": 1,
             "actions": {
+                "forge": {
+                    "requiresOneOf": [
+                    ],
+                    "learn": [
+                    ],
+                    "get": "iron",
+                    "displayName": "Forger"
+                },
                 "hammer": {
                     "requiresOneOf": [
                         "forging",
@@ -1471,14 +1479,6 @@ class Data {
                     "get": "tool",
                     "displayName": "Marteler"
                 },
-                // "forge": {
-                //     "requiresOneOf": [
-                //     ],
-                //     "learn": [
-                //     ],
-                //     "get": "tool",
-                //     "displayName": "Forger"
-                // },
                 "alloy": {
                     "requiresOneOf": [
                         "alloying",
@@ -1500,6 +1500,18 @@ class Data {
             "category": "building_material",
             "regeneration": 1,
             "actions": {
+                "temper": {
+                    "requiresOneOf": [
+                        "smithing",
+                        "steelworking"
+                    ],
+                    "learn": [
+                        "metallurgy",
+                        "tempering"
+                    ],
+                    "get": "steel",
+                    "displayName": "Tremper"
+                },
                 "forge": {
                     "requiresOneOf": [
                         "smithing",
@@ -1515,18 +1527,6 @@ class Data {
                     ],
                     "get": "tool",
                     "displayName": "Forger"
-                },
-                "temper": {
-                    "requiresOneOf": [
-                        "smithing",
-                        "steelworking"
-                    ],
-                    "learn": [
-                        "metallurgy",
-                        "tempering"
-                    ],
-                    "get": "steel",
-                    "displayName": "Tremper"
                 },
                 // "machine": {
                 //     "requiresOneOf": [
@@ -1617,6 +1617,18 @@ class Data {
             "category": "building_material",
             "regeneration": 1,
             "actions": {
+                "polish": {
+                    "requiresOneOf": [
+                        "polishing",
+                        "metalworking",
+                        "tools"
+                    ],
+                    "learn": [
+                        "material_science"
+                    ],
+                    "get": "bronze",
+                    "displayName": "Polir"
+                },
                 "hammer": {
                     "requiresOneOf": [
                         "casting",
@@ -1641,18 +1653,6 @@ class Data {
                 //     "get": "tool",
                 //     "displayName": "Couler"
                 // },
-                "polish": {
-                    "requiresOneOf": [
-                        "polishing",
-                        "metalworking",
-                        "tools"
-                    ],
-                    "learn": [
-                        "material_science"
-                    ],
-                    "get": "bronze",
-                    "displayName": "Polir"
-                }
             }
         },
         "limestone": {
@@ -1697,6 +1697,16 @@ class Data {
             "category": "comfort",
             "regeneration": 1,
             "actions": {
+                "analyze": {
+                    "requiresOneOf": [
+                        "chemistry",
+                        "science",
+                        "material_science"
+                    ],
+                    "learn": [],
+                    "get": "lime",
+                    "displayName": "Analyser"
+                },
                 "mix": {
                     "requiresOneOf": [],
                     "learn": [
@@ -1718,16 +1728,6 @@ class Data {
                     ],
                     "get": "plaster",
                     "displayName": "Enduire"
-                },
-                "analyze": {
-                    "requiresOneOf": [
-                        "chemistry",
-                        "science",
-                        "material_science"
-                    ],
-                    "learn": [],
-                    "get": "science",
-                    "displayName": "Analyser"
                 }
             }
         },
@@ -1802,6 +1802,20 @@ class Data {
             "category": "comfort",
             "regeneration": 1,
             "actions": {
+                "improve": {
+                    "requiresOneOf": [
+                        "pottery",
+                        "ceramics",
+                        "material_science",
+                        "food_safety"
+                    ],
+                    "learn": [
+                        "storage",
+                        "crafting"
+                    ],
+                    "get": "containers",
+                    "displayName": "Améliorer"
+                },
                 "fill": {
                     "requiresOneOf": [
                         "food_storage",
@@ -1826,20 +1840,6 @@ class Data {
                 //     "get": "preserved_food",
                 //     "displayName": "Conserver"
                 // },
-                "improve": {
-                    "requiresOneOf": [
-                        "pottery",
-                        "ceramics",
-                        "material_science",
-                        "food_safety"
-                    ],
-                    "learn": [
-                        "storage",
-                        "crafting"
-                    ],
-                    "get": "containers",
-                    "displayName": "Améliorer"
-                }
             }
         },
         "compost": {
@@ -1849,6 +1849,14 @@ class Data {
             "category": "energy",
             "regeneration": 1,
             "actions": {
+                "improve": {
+                    "requiresOneOf": [
+                    ],
+                    "learn": [
+                    ],
+                    "get": "compost",
+                    "displayName": "Améliorer"
+                },
                 "complete": {
                     "requiresOneOf": [
                         "experimentation",
@@ -1877,15 +1885,7 @@ class Data {
                     ],
                     "get": "science",
                     "displayName": "Analyser"
-                },
-                // "improve": {
-                //     "requiresOneOf": [
-                //     ],
-                //     "learn": [
-                //     ],
-                //     "get": "soil",
-                //     "displayName": "Améliorer"
-                // }
+                }
             }
         },
         "soil": {
@@ -1895,6 +1895,14 @@ class Data {
             "category": "energy",
             "regeneration": 1,
             "actions": {
+                "sample": {
+                    "requiresOneOf": [
+                    ],
+                    "learn": [
+                    ],
+                    "get": "soil",
+                    "displayName": "Prélever"
+                },
                 "observe": {
                     "requiresOneOf": [
                         "sampling",
@@ -1923,15 +1931,7 @@ class Data {
                     ],
                     "get": "wild_wheat",
                     "displayName": "Cultiver"
-                },
-                // "sample": {
-                //     "requiresOneOf": [
-                //     ],
-                //     "learn": [
-                //     ],
-                //     "get": "science",
-                //     "displayName": "Prélever"
-                // }
+                }
             }
         },
         "ceramics": {
@@ -2485,6 +2485,18 @@ class Data {
             "category": "living",
             "regeneration": 1,
             "actions": {
+                "study": {
+                    "requiresOneOf": [
+                        "animal_husbandry",
+                        "animal_nutrition",
+                        "domestication"
+                    ],
+                    "learn": [
+                        "tanning"
+                    ],
+                    "get": "animals",
+                    "displayName": "Étudier"
+                },
                 "hunt": {
                     "requiresOneOf": [],
                     "learn": [
@@ -2509,18 +2521,6 @@ class Data {
                     ],
                     "get": "domesticated_animals",
                     "displayName": "Domestiquer"
-                },
-                "study": {
-                    "requiresOneOf": [
-                        "animal_husbandry",
-                        "animal_nutrition",
-                        "domestication"
-                    ],
-                    "learn": [
-                        "tanning"
-                    ],
-                    "get": "science",
-                    "displayName": "Étudier"
                 }
             }
         },
@@ -2531,15 +2531,6 @@ class Data {
             "category": "living",
             "regeneration": 1,
             "actions": {
-                "shear": {
-                    "requiresOneOf": [],
-                    "learn": [
-                        "textile",
-                        "tools"
-                    ],
-                    "get": "wool",
-                    "displayName": "Raser"
-                },
                 "slaughter": {
                     "requiresOneOf": [
                         "animal_husbandry",
@@ -2552,6 +2543,15 @@ class Data {
                     ],
                     "get": "domesticated_animals",
                     "displayName": "Abattre"
+                },
+                "shear": {
+                    "requiresOneOf": [],
+                    "learn": [
+                        "textile",
+                        "tools"
+                    ],
+                    "get": "wool",
+                    "displayName": "Raser"
                 },
                 "skin": {
                     "requiresOneOf": [
@@ -2591,6 +2591,15 @@ class Data {
             "category": "food",
             "regeneration": 1,
             "actions": {
+                "produce": {
+                    "requiresOneOf": [],
+                    "learn": [
+                        "heat",
+                        "chemistry"
+                    ],
+                    "get": "fermented_drink",
+                    "displayName": "Produire"
+                },
                 "distill": {
                     "requiresOneOf": [],
                     "learn": [
@@ -2620,15 +2629,15 @@ class Data {
     };
 
     static categories = {
-        food: { categoryName: "food", categoryImageName: "food", categoryDisplayName: "Nourriture", fatigue: 3 },
-        tool: { categoryName: "tool", categoryImageName: "tool", categoryDisplayName: "Outils", fatigue: 3 },
-        raw_material: { categoryName: "raw_material", categoryImageName: "raw_material", categoryDisplayName: "Matériaux", fatigue: 4 },
-        building_material: { categoryName: "building_material", categoryImageName: "building_material", categoryDisplayName: "Matériaux de construction", fatigue: 4 },
-        comfort: { categoryName: "comfort", categoryImageName: "comfort", categoryDisplayName: "Confort", fatigue: 4 },
-        misc: { categoryName: "misc", categoryImageName: "misc", categoryDisplayName: "Autres", fatigue: 5 },
-        energy: { categoryName: "energy", categoryImageName: "energy", categoryDisplayName: "Énergie", fatigue: 5 },
-        medicine: { categoryName: "medicine", categoryImageName: "medicine", categoryDisplayName: "Médicaments", fatigue: 4 },
-        living: { categoryName: "living", categoryImageName: "living", categoryDisplayName: "Animaux", fatigue: 4 }
+        food: { categoryName: "food", categoryImageName: "food", categoryDisplayName: "Nourriture", fatigue: 6 },
+        tool: { categoryName: "tool", categoryImageName: "tool", categoryDisplayName: "Outils", fatigue: 6 },
+        raw_material: { categoryName: "raw_material", categoryImageName: "raw_material", categoryDisplayName: "Matériaux", fatigue: 7 },
+        building_material: { categoryName: "building_material", categoryImageName: "building_material", categoryDisplayName: "Matériaux de construction", fatigue: 7 },
+        comfort: { categoryName: "comfort", categoryImageName: "comfort", categoryDisplayName: "Confort", fatigue: 7 },
+        misc: { categoryName: "misc", categoryImageName: "misc", categoryDisplayName: "Autres", fatigue: 8 },
+        energy: { categoryName: "energy", categoryImageName: "energy", categoryDisplayName: "Énergie", fatigue: 8 },
+        medicine: { categoryName: "medicine", categoryImageName: "medicine", categoryDisplayName: "Médicaments", fatigue: 7 },
+        living: { categoryName: "living", categoryImageName: "living", categoryDisplayName: "Animaux", fatigue: 7 }
     }
 
     static creatableUnits = [
@@ -2639,7 +2648,7 @@ class Data {
 
         healer: {
             unitName: "healer",
-            isHarvester: true,
+            isHarvester: false,
             range: 2,
             sprite: { imageName: "healer", width: 64, height: 64, radius: 48 },
             hitbox: { type: "circle", radius: 48 },

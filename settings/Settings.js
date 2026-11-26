@@ -57,4 +57,5 @@ class Settings {
     static damageAnimationDelay = 600;
     static attackAnimationDuration = 800;
     static disappearTimeout = 800;
+    static masteryFatigueReduction = 3;
 }

@@ -6,7 +6,8 @@ class Images {
     static otherImages = Util.loadImages("others/", [
         "range",
         "damage",
-        "effect"
+        "effect",
+        "heal"
     ]);
 
     static tileImages = Util.loadImages("tiles/", [

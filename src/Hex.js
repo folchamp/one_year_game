@@ -93,10 +93,10 @@ class Hex {
         });
         this.evolveBiome();
     }
-    harvest(resourceName) {
+    harvest(resourceName, masters) {
         this.resources.forEach((resource) => {
             if (resource.isAvailable && resource.resourceData.resourceName === resourceName) {
-                let fatigueIncrease = Data.categories[Data.resources[resourceName].category].fatigue;
+                let fatigueIncrease = Data.categories[Data.resources[resourceName].category].fatigue - (masters ? Settings.masteryFatigueReduction : 0);
                 this.fatigue += fatigueIncrease;
                 // test sans le concept 
                 // resource.isAvailable = false; 
