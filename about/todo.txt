@@ -600,7 +600,12 @@ augmenter le nombre d'unités différentes
 chaque categorie de ressource sert pour une unité
 toutes les ressources peuvent se créer elles-mêmes
 une dizaine de corrections de micro-bugs
-
+♥ 27/11/2026
+testing
+♥ 28/11/2026
+testing
+♥ 29/11/2026
+rien pour l'instant !
 
 
 ********************
