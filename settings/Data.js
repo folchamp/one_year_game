@@ -3174,6 +3174,7 @@ class Data {
             treshold: 0.45,
             amountOfResources: 1,
             resources: [
+                "wood",
                 "animals",
                 "fruits",
                 "iron_ore",

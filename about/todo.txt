@@ -607,13 +607,14 @@ testing
 ♥ 29/11/2026
 nouvelle IA
 ♥ 30/11/2026
-
-
+bugfix IA
+equilibrage ressources
 
 ********************
 TODO
 ********************
 ---------- EN COURS ----------
+faire en sorte que l'IA s'intéresse à d'autres ressources que wood et raw_material
 menu ♦ new game ♦ continue ♦ help ♦ about  
 bouton play again
 regrouper le minerai en un seul ???
