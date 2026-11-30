@@ -555,7 +555,7 @@ class IA {
 
                 if (
                     requirementsMet &&
-                    (category === "food" || category === "tool")
+                    (category === "food" || category === "raw_material")
                 ) {
                     return {
                         resource,

@@ -33,7 +33,7 @@ class Settings {
         "orange"
     ]
     // static amountOfPlayers = 1;
-    static amountOfPlayers = 6;
+    static amountOfPlayers = 2;
     static maxAmountOfPlayers = 6; // TODO make this bigger
     static playerColorArcRadius = 20;
     static playerColorArcOffset = 8;
